@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "0.3.1",
-  "notes": "接入在线更新：打开 App 自动检查新版本，点击立即更新后显示下载进度，校验完成后进入系统安装界面。支持取消、失败重试与 HTTPS 下载重定向。本地浮雕生成可离线使用。",
-  "apkUrl": "https://github.com/Riedel12315/relief-studio-updates/releases/download/v0.3.1/relief-studio-0.3.1.apk",
-  "sha256": "9ff817a933fc92d009f91a25fcd16cefbf44d9dd889324da95a22b71509f507f"
+  "versionCode": 5,
+  "versionName": "0.4.0",
+  "notes": "提升浮雕精细度：标准网格 320、精细网格 512；保边细节增强；圆形底板使用连续圆周边界并优化挂孔边缘；圆形居中裁切；动漫和水墨 AI 支持 512 像素输入；平滑模型预览。旧作品需重新生成以应用改进。",
+  "apkUrl": "https://github.com/Riedel12315/relief-studio-updates/releases/download/v0.4.0/relief-studio-0.4.0.apk",
+  "sha256": "8c82f060d5afdb88ead39416ff99ee928454dcb55c008097fee4682f8a063b75"
 }
