@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "0.4.0",
-  "notes": "提升浮雕精细度：标准网格 320、精细网格 512；保边细节增强；圆形底板使用连续圆周边界并优化挂孔边缘；圆形居中裁切；动漫和水墨 AI 支持 512 像素输入；平滑模型预览。旧作品需重新生成以应用改进。",
-  "apkUrl": "https://github.com/Riedel12315/relief-studio-updates/releases/download/v0.4.0/relief-studio-0.4.0.apk",
-  "sha256": "8c82f060d5afdb88ead39416ff99ee928454dcb55c008097fee4682f8a063b75"
+  "versionCode": 6,
+  "versionName": "0.5.0",
+  "notes": "新增 DeepSeek AI 辅助入口：设置中加密保存自己的 API Key，选择照片后可请求主体与参数分析，确认后应用风格、高度、精度、Gamma 和细节增强建议。照片发送前需要明确勾选同意，基础浮雕仍可离线生成。",
+  "apkUrl": "https://github.com/Riedel12315/relief-studio-updates/releases/download/v0.5.0/relief-studio-0.5.0.apk",
+  "sha256": "6d62a8376656d409dcb18f1ed160f96799e153847ef4a6da3dd4287c0ff822d6"
 }
