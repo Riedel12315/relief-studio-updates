@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "0.7.0",
-  "notes": "新增独立精修页，改善 AI 建议滚动显示；提供整图、人物、指定主体与自定义要求，支持涂选、擦除和撤销；本地检测尖峰并平滑真实高度场，DeepSeek 可参考测量结果推荐参数；保留基础与精修模型对比。新增共享 iOS 原生工程与双端构建流程。AI 布局为粗略估计，建议检查选区。",
-  "apkUrl": "https://github.com/Riedel12315/relief-studio-updates/releases/download/v0.7.0/relief-studio-0.7.0.apk",
-  "sha256": "5f1f16b3161480e36b82ad3c1b3d86bab8da875c633b3e3ede443aecd93d7d0a"
+  "versionCode": 10,
+  "versionName": "0.8.0",
+  "notes": "新增可执行 AI 辅助：图片编辑、透明背景擦除、指定对象凸显；新增独立图像服务配置；语音描述可生成场景图并制作浮雕，有照片时可语音编辑；界面统一使用 AI 辅助称呼；新建、启动和重新进入清理当前草稿，作品由作品库主动打开。图像创作需配置相应服务密钥，联网效果与录音识别请在真机验证。",
+  "apkUrl": "https://github.com/Riedel12315/relief-studio-updates/releases/download/v0.8.0/relief-studio-0.8.0.apk",
+  "sha256": "e33f828333d909020d9051b3a63fe813e65954a89d3d2f6b3b6ef970b40e67f7"
 }
