@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "0.5.0",
-  "notes": "新增 DeepSeek AI 辅助入口：设置中加密保存自己的 API Key，选择照片后可请求主体与参数分析，确认后应用风格、高度、精度、Gamma 和细节增强建议。照片发送前需要明确勾选同意，基础浮雕仍可离线生成。",
-  "apkUrl": "https://github.com/Riedel12315/relief-studio-updates/releases/download/v0.5.0/relief-studio-0.5.0.apk",
-  "sha256": "6d62a8376656d409dcb18f1ed160f96799e153847ef4a6da3dd4287c0ff822d6"
+  "versionCode": 7,
+  "versionName": "0.5.1",
+  "notes": "修复更新下载中断后从零重下的问题：保留下载进度、HTTP Range 断点续传、自动重试、兼容不支持续传的服务器，显示更具体的错误信息。旧版下载器若持续失败，可先通过电脑上的 APK 覆盖安装本版本。",
+  "apkUrl": "https://github.com/Riedel12315/relief-studio-updates/releases/download/v0.5.1/relief-studio-0.5.1.apk",
+  "sha256": "d64ebf625368c8b632846a39841ce8a2438eaf8e16e2543235493706a3527f2d"
 }
