@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "0.5.1",
-  "notes": "修复更新下载中断后从零重下的问题：保留下载进度、HTTP Range 断点续传、自动重试、兼容不支持续传的服务器，显示更具体的错误信息。旧版下载器若持续失败，可先通过电脑上的 APK 覆盖安装本版本。",
-  "apkUrl": "https://github.com/Riedel12315/relief-studio-updates/releases/download/v0.5.1/relief-studio-0.5.1.apk",
-  "sha256": "d64ebf625368c8b632846a39841ce8a2438eaf8e16e2543235493706a3527f2d"
+  "versionCode": 8,
+  "versionName": "0.6.0",
+  "notes": "AI 主体覆盖与粗略深度布局实际参与本地浮雕高度计算；新增融合强度调节、布局预览、基础模型与 AI 增强模型切换及所选模型导出。AI 布局为粗略估计，实际照片效果需使用自己的 API Key 验证。",
+  "apkUrl": "https://github.com/Riedel12315/relief-studio-updates/releases/download/v0.6.0/relief-studio-0.6.0.apk",
+  "sha256": "c1a580000ae9ae0fcee81490f08b39715d328d12a7490a254559ceeeae714dfc"
 }
